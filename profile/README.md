@@ -40,6 +40,7 @@ Stay tuned as we grow our presence here!
 -   🌐 Website: [shadybrookfarm.com](https://shadybrookfarm.com)
 -   📷 Instagram: [@shadybrookfarm](https://www.instagram.com/shadybrookfarm/)
 -   👍 Facebook: [Shady Brook Farm](https://www.facebook.com/shadybrookfarmstand/)
+-   💼 LinkedIn: [Shady Brook Farm](https://www.linkedin.com/company/shady-brook-farm/)
 -   ✉️ Email: it@shadybrookfarm.com
 
 ⭐ If you’re interested in what we’re building, give our projects a
